@@ -6,7 +6,7 @@ namespace CK.DB.GuestActor
     /// <summary>
     /// Simple poco which represents guest actor information.
     /// </summary>
-    public interface IGuestActorInfo : IPoco
+    public partial interface IGuestActorInfo : IPoco
     {
         /// <summary>
         /// The token associated to the guest actor.
